@@ -1,0 +1,20 @@
+node_modules
+.DS_Store
+.env
+
+# never commit videos
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.avi
+
+raw/
+trimmed/
+output/
+
+# upload state + logs
+posted.json
+upload.log
+upload.err.log

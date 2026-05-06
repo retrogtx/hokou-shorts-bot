@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.hokou.upload</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/amrit/.nvm/versions/node/v22.21.1/bin/node</string>
+        <string>/Users/amrit/Code/hokou-shorts-bot/node_modules/.bin/tsx</string>
+        <string>--env-file=.env</string>
+        <string>src/upload.ts</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/amrit/Code/hokou-shorts-bot</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>9</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/amrit/Code/hokou-shorts-bot/upload.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/amrit/Code/hokou-shorts-bot/upload.err.log</string>
+</dict>
+</plist>
